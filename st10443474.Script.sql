@@ -31,13 +31,13 @@ VALUES
 (1, 'Debbie', 'Theart', '1980-03-17'),
 (2, 'Thomas', 'Duncan', '1976-08-12');
 
--- Insert data into Doctor table
+-- Doctor table
 INSERT INTO Doctor (DoctorID, DoctorName, DoctorSurname)
 VALUES
 (1, 'Zintle', 'Nukani'),
 (2, 'Ravi', 'Maharaj');
 
--- Insert data into Appointment table
+-- Appointment table
 INSERT INTO Appointment (AppointmentID, AppointmentDate, AppointmentTime, AppointmentDuration, DoctorID, PatientID)
 VALUES
 (1, '2025-01-15', '09:00:00', 15, 2, 1),
@@ -45,7 +45,7 @@ VALUES
 (3, '2025-01-20', '10:00:00', 15, 1, 1),
 (4, '2025-01-21', '11:00:00', 15, 2, 1);
 
--- Q3.5: Display appointments between 2025-01-16 and 2025-01-20 (inclusive)
+-- Q3.5: appointments between 2025-01-16 and 2025-01-20
 SELECT *
 FROM Appointment
 WHERE AppointmentDate BETWEEN '2025-01-16' AND '2025-01-20';
